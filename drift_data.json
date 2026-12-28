@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28 09:03:12 UTC",
+  "generated_at": "2026-12-28 20:28:31 UTC",
   "source": "Neptune Star Schema Knowledge Graph \u2014 hourly generation",
   "metrics": [
     {
@@ -9,11 +9,11 @@
       "zip_code": "10011",
       "region": "Northeast",
       "store_type": "Flagship Store",
-      "gross_margin": 44.22,
-      "return_rate": 0.33,
-      "aov": 228.31,
-      "discount_rate": 8.71,
-      "net_sales": 1395.69,
+      "gross_margin": 46.85,
+      "return_rate": 0.39,
+      "aov": 186.3,
+      "discount_rate": 12.44,
+      "net_sales": 1067.81,
       "txn_count": 5
     },
     {
@@ -23,12 +23,12 @@
       "zip_code": "90010",
       "region": "West",
       "store_type": "Retail Store",
-      "gross_margin": 63.51,
+      "gross_margin": 53.62,
       "return_rate": 0.0,
-      "aov": 134.26,
+      "aov": 118.28,
       "discount_rate": 0.0,
-      "net_sales": 306.7,
-      "txn_count": 3
+      "net_sales": 304.27,
+      "txn_count": 2
     },
     {
       "store_id": "STR-003",
@@ -37,11 +37,11 @@
       "zip_code": "60604",
       "region": "Midwest",
       "store_type": "Retail Store",
-      "gross_margin": 48.72,
+      "gross_margin": 42.53,
       "return_rate": 0.0,
-      "aov": 1583.15,
-      "discount_rate": 2.96,
-      "net_sales": 3735.49,
+      "aov": 1590.95,
+      "discount_rate": 3.85,
+      "net_sales": 3215.26,
       "txn_count": 2
     },
     {
@@ -51,12 +51,12 @@
       "zip_code": "77056",
       "region": "South",
       "store_type": "Retail Store",
-      "gross_margin": 60.67,
+      "gross_margin": 56.71,
       "return_rate": 0.0,
-      "aov": 113.97,
-      "discount_rate": 6.73,
-      "net_sales": 514.32,
-      "txn_count": 6
+      "aov": 108.68,
+      "discount_rate": 5.44,
+      "net_sales": 552.61,
+      "txn_count": 4
     },
     {
       "store_id": "STR-005",
@@ -65,12 +65,12 @@
       "zip_code": "85050",
       "region": "West",
       "store_type": "Retail Store",
-      "gross_margin": 49.88,
+      "gross_margin": 51.59,
       "return_rate": 0.0,
-      "aov": 164.09,
+      "aov": 143.85,
       "discount_rate": 0.0,
-      "net_sales": 370.92,
-      "txn_count": 2
+      "net_sales": 332.99,
+      "txn_count": 4
     },
     {
       "store_id": "STR-006",
@@ -79,11 +79,11 @@
       "zip_code": "19102",
       "region": "Northeast",
       "store_type": "Retail Store",
-      "gross_margin": 47.18,
+      "gross_margin": 58.67,
       "return_rate": 0.0,
-      "aov": 103.13,
-      "discount_rate": 2.24,
-      "net_sales": 469.96,
+      "aov": 123.93,
+      "discount_rate": 2.23,
+      "net_sales": 425.02,
       "txn_count": 4
     },
     {
@@ -93,11 +93,11 @@
       "zip_code": "78205",
       "region": "South",
       "store_type": "Retail Store",
-      "gross_margin": 52.23,
+      "gross_margin": 62.9,
       "return_rate": 0.0,
-      "aov": 63.59,
-      "discount_rate": 4.02,
-      "net_sales": 331.41,
+      "aov": 87.4,
+      "discount_rate": 5.49,
+      "net_sales": 266.85,
       "txn_count": 3
     },
     {
@@ -107,11 +107,11 @@
       "zip_code": "98101",
       "region": "West",
       "store_type": "Retail Store",
-      "gross_margin": 64.02,
+      "gross_margin": 60.95,
       "return_rate": 0.0,
-      "aov": 83.22,
+      "aov": 120.8,
       "discount_rate": 0.0,
-      "net_sales": 238.94,
+      "net_sales": 259.34,
       "txn_count": 3
     },
     {
@@ -121,11 +121,11 @@
       "zip_code": "80202",
       "region": "West",
       "store_type": "Retail Store",
-      "gross_margin": 61.31,
+      "gross_margin": 60.45,
       "return_rate": 0.0,
-      "aov": 179.04,
-      "discount_rate": 13.78,
-      "net_sales": 322.97,
+      "aov": 162.11,
+      "discount_rate": 9.34,
+      "net_sales": 294.5,
       "txn_count": 2
     },
     {
@@ -135,12 +135,12 @@
       "zip_code": "\u2014",
       "region": "National",
       "store_type": "E-Commerce",
-      "gross_margin": 66.19,
+      "gross_margin": 66.67,
       "return_rate": 0.0,
-      "aov": 109.94,
-      "discount_rate": 4.48,
-      "net_sales": 408.07,
-      "txn_count": 2
+      "aov": 99.85,
+      "discount_rate": 5.15,
+      "net_sales": 360.34,
+      "txn_count": 4
     }
   ],
   "alerts": [
@@ -150,28 +150,29 @@
       "address": "100 Fifth Avenue",
       "zip_code": "10011",
       "metric": "return_rate",
-      "actual": 0.33,
-      "baseline": 0.03,
+      "actual": 0.39,
+      "baseline": 0.04,
       "drift_pct": 900.0,
       "severity": "CRITICAL",
-      "net_sales": 1395.69,
-      "loss_30d": 15073.45,
-      "loss_60d": 30146.9,
-      "loss_90d": 45220.36,
+      "net_sales": 1067.81,
+      "loss_30d": 11532.35,
+      "loss_60d": 23064.7,
+      "loss_90d": 34597.04,
       "graph_context": {
         "category": [
-          "Footwear"
+          "Footwear",
+          "Electronics",
+          "Apparel"
         ],
         "loyalty": [
           "Gold",
           "Bronze"
         ],
         "promo_type": [
-          "Seasonal",
-          "Flash"
+          "Loyalty"
         ]
       },
-      "recommendation": "ROOT CAUSE\nReturn rate is 900.0% above baseline at Manhattan Flagship. Product quality or expectation mismatches are driving excess returns.\n\nIMMEDIATE ACTIONS\n\u2022 Audit top returned SKUs for quality or description inaccuracies\n\u2022 Tighten return policy enforcement for non-defective items\n\u2022 Add product Q&A and size guides to reduce expectation gaps\n\nSTRATEGIC RECOMMENDATIONS\n\u2022 Implement pre-shipment quality checks for flagged categories\n\u2022 Track return reason codes and feed back to buying team\n\nLOSS PREVENTION\nExcess returns will cost $45,220 in 90 days if unaddressed."
+      "recommendation": "ROOT CAUSE\nReturn rate is 900.0% above baseline at Manhattan Flagship. Product quality or expectation mismatches are driving excess returns.\n\nIMMEDIATE ACTIONS\n\u2022 Audit top returned SKUs for quality or description inaccuracies\n\u2022 Tighten return policy enforcement for non-defective items\n\u2022 Add product Q&A and size guides to reduce expectation gaps\n\nSTRATEGIC RECOMMENDATIONS\n\u2022 Implement pre-shipment quality checks for flagged categories\n\u2022 Track return reason codes and feed back to buying team\n\nLOSS PREVENTION\nExcess returns will cost $34,597 in 90 days if unaddressed."
     },
     {
       "store_id": "STR-001",
@@ -179,32 +180,33 @@
       "address": "100 Fifth Avenue",
       "zip_code": "10011",
       "metric": "discount_rate",
-      "actual": 8.71,
-      "baseline": 4.29,
-      "drift_pct": 102.9,
+      "actual": 12.44,
+      "baseline": 4.39,
+      "drift_pct": 183.1,
       "severity": "CRITICAL",
-      "net_sales": 1395.69,
-      "loss_30d": 1292.55,
-      "loss_60d": 2585.1,
-      "loss_90d": 3877.65,
+      "net_sales": 1067.81,
+      "loss_30d": 1759.64,
+      "loss_60d": 3519.29,
+      "loss_90d": 5278.93,
       "graph_context": {
         "category": [
-          "Furniture",
+          "Footwear",
           "Electronics"
         ],
         "channel": [
           "All"
         ],
         "promo_type": [
-          "Seasonal",
-          "Loyalty"
+          "nan",
+          "Flash",
+          "Seasonal"
         ],
         "promotion": [
-          "Loyalty Gold Reward",
-          "No Promotion"
+          "No Promotion",
+          "Loyalty Gold Reward"
         ]
       },
-      "recommendation": "ROOT CAUSE\nDiscount rate is 102.9% above baseline at Manhattan Flagship. Promotions are being applied too broadly, eroding net revenue.\n\nIMMEDIATE ACTIONS\n\u2022 Cap stackable promotions \u2014 disable overlapping discount combinations\n\u2022 Restrict discount eligibility to top loyalty tiers only\n\u2022 Set a per-transaction discount ceiling of 15%\n\nSTRATEGIC RECOMMENDATIONS\n\u2022 Redesign promotion calendar to space discount events 3+ weeks apart\n\u2022 Shift to personalised offers based on customer loyalty tier\n\nLOSS PREVENTION\nExcess discounting will cost $3,878 in 90 days."
+      "recommendation": "ROOT CAUSE\nDiscount rate is 183.1% above baseline at Manhattan Flagship. Promotions are being applied too broadly, eroding net revenue.\n\nIMMEDIATE ACTIONS\n\u2022 Cap stackable promotions \u2014 disable overlapping discount combinations\n\u2022 Restrict discount eligibility to top loyalty tiers only\n\u2022 Set a per-transaction discount ceiling of 15%\n\nSTRATEGIC RECOMMENDATIONS\n\u2022 Redesign promotion calendar to space discount events 3+ weeks apart\n\u2022 Shift to personalised offers based on customer loyalty tier\n\nLOSS PREVENTION\nExcess discounting will cost $5,279 in 90 days."
     },
     {
       "store_id": "STR-001",
@@ -212,27 +214,27 @@
       "address": "100 Fifth Avenue",
       "zip_code": "10011",
       "metric": "net_sales",
-      "actual": 1395.69,
-      "baseline": 809.45,
-      "drift_pct": 72.4,
+      "actual": 1067.81,
+      "baseline": 707.9,
+      "drift_pct": 50.8,
       "severity": "CRITICAL",
-      "net_sales": 1395.69,
-      "loss_30d": 1010.48,
-      "loss_60d": 2020.96,
-      "loss_90d": 3031.44,
+      "net_sales": 1067.81,
+      "loss_30d": 542.45,
+      "loss_60d": 1084.89,
+      "loss_90d": 1627.34,
       "graph_context": {
         "category": [
           "Apparel",
-          "Furniture",
-          "Grocery"
+          "Furniture"
         ],
         "brand": [
-          "StyleMax"
+          "StyleMax",
+          "GameForce",
+          "ComfortWork"
         ],
         "loyalty": [
           "Gold",
-          "Platinum",
-          "Silver"
+          "Platinum"
         ],
         "region": [
           "Northeast"
@@ -247,23 +249,24 @@
       "zip_code": "90010",
       "metric": "return_rate",
       "actual": 0.0,
-      "baseline": 0.03,
+      "baseline": 0.04,
       "drift_pct": -100.0,
       "severity": "CRITICAL",
-      "net_sales": 306.7,
-      "loss_30d": 368.04,
-      "loss_60d": 736.08,
-      "loss_90d": 1104.12,
+      "net_sales": 304.27,
+      "loss_30d": 365.12,
+      "loss_60d": 730.25,
+      "loss_90d": 1095.37,
       "graph_context": {
         "category": [
-          "Footwear"
+          "Electronics"
         ],
         "loyalty": [
+          "Bronze",
+          "Silver",
           "Platinum"
         ],
         "promo_type": [
-          "nan",
-          "Loyalty"
+          "Flash"
         ]
       },
       "recommendation": "Return rate is below baseline at LA Downtown \u2014 product quality and customer satisfaction are strong. Sustain current quality controls."
@@ -274,31 +277,34 @@
       "address": "500 Wilshire Blvd",
       "zip_code": "90010",
       "metric": "aov",
-      "actual": 134.26,
-      "baseline": 276.27,
-      "drift_pct": -51.4,
+      "actual": 118.28,
+      "baseline": 274.22,
+      "drift_pct": -56.9,
       "severity": "CRITICAL",
-      "net_sales": 306.7,
-      "loss_30d": 94.59,
-      "loss_60d": 189.17,
-      "loss_90d": 283.76,
+      "net_sales": 304.27,
+      "loss_30d": 103.88,
+      "loss_60d": 207.76,
+      "loss_90d": 311.63,
       "graph_context": {
         "loyalty": [
           "Silver",
-          "Gold",
-          "Platinum"
+          "Bronze",
+          "Gold"
         ],
         "promotion": [
-          "Christmas Special"
+          "Loyalty Platinum Reward",
+          "Christmas Special",
+          "Valentine's Day Special"
         ],
         "segment": [
-          "Wholesale"
+          "Wholesale",
+          "Retail"
         ],
         "channel": [
           "All"
         ]
       },
-      "recommendation": "ROOT CAUSE\nAverage order value is 51.4% below baseline at LA Downtown. Customers are purchasing fewer items per visit.\n\nIMMEDIATE ACTIONS\n\u2022 Launch bundle promotions linking top categories at checkout\n\u2022 Retrain staff on upsell scripts targeting loyalty-tier customers\n\u2022 Activate minimum-spend promotions to lift basket size\n\nSTRATEGIC RECOMMENDATIONS\n\u2022 Introduce loyalty-tier AOV targets \u2014 reward customers exceeding monthly spend thresholds\n\u2022 Analyse category affinity data for personalised cross-sell recommendations\n\nLOSS PREVENTION\nAn AOV shortfall of 51.4% costs $284 over 90 days."
+      "recommendation": "ROOT CAUSE\nAverage order value is 56.9% below baseline at LA Downtown. Customers are purchasing fewer items per visit.\n\nIMMEDIATE ACTIONS\n\u2022 Launch bundle promotions linking top categories at checkout\n\u2022 Retrain staff on upsell scripts targeting loyalty-tier customers\n\u2022 Activate minimum-spend promotions to lift basket size\n\nSTRATEGIC RECOMMENDATIONS\n\u2022 Introduce loyalty-tier AOV targets \u2014 reward customers exceeding monthly spend thresholds\n\u2022 Analyse category affinity data for personalised cross-sell recommendations\n\nLOSS PREVENTION\nAn AOV shortfall of 56.9% costs $312 over 90 days."
     },
     {
       "store_id": "STR-002",
@@ -307,30 +313,30 @@
       "zip_code": "90010",
       "metric": "discount_rate",
       "actual": 0.0,
-      "baseline": 4.29,
+      "baseline": 4.39,
       "drift_pct": -100.0,
       "severity": "CRITICAL",
-      "net_sales": 306.7,
-      "loss_30d": 276.03,
-      "loss_60d": 552.06,
-      "loss_90d": 828.09,
+      "net_sales": 304.27,
+      "loss_30d": 273.84,
+      "loss_60d": 547.69,
+      "loss_90d": 821.53,
       "graph_context": {
         "category": [
-          "Home & Kitchen",
-          "Electronics",
+          "Grocery",
+          "Furniture",
           "Footwear"
         ],
         "channel": [
           "All"
         ],
         "promo_type": [
-          "nan",
-          "Flash",
+          "Loyalty",
           "Seasonal"
         ],
         "promotion": [
-          "Loyalty Gold Reward",
-          "Easter Weekend"
+          "Loyalty Platinum Reward",
+          "Easter Weekend",
+          "No Promotion"
         ]
       },
       "recommendation": "Discount rate is below baseline at LA Downtown \u2014 promotions are well-controlled. Monitor to ensure discount reduction is not suppressing conversion rates."
@@ -341,23 +347,25 @@
       "address": "500 Wilshire Blvd",
       "zip_code": "90010",
       "metric": "net_sales",
-      "actual": 306.7,
-      "baseline": 809.45,
-      "drift_pct": -62.1,
+      "actual": 304.27,
+      "baseline": 707.9,
+      "drift_pct": -57.0,
       "severity": "CRITICAL",
-      "net_sales": 306.7,
-      "loss_30d": 190.46,
-      "loss_60d": 380.92,
-      "loss_90d": 571.38,
+      "net_sales": 304.27,
+      "loss_30d": 173.43,
+      "loss_60d": 346.87,
+      "loss_90d": 520.3,
       "graph_context": {
         "category": [
+          "Apparel",
           "Sports & Fitness",
-          "Grocery"
+          "Furniture"
         ],
         "brand": [
-          "ComfortWork"
+          "GameForce"
         ],
         "loyalty": [
+          "Gold",
           "Platinum",
           "Silver"
         ],
@@ -365,7 +373,7 @@
           "West"
         ]
       },
-      "recommendation": "ROOT CAUSE\nNet sales at LA Downtown are 62.1% below the cross-store baseline. Key categories and customer segments are underperforming.\n\nIMMEDIATE ACTIONS\n\u2022 Launch a flash promotion on top categories this week\n\u2022 Activate email/push campaigns targeting loyalty-tier customers in West\n\u2022 Review stock levels \u2014 stockouts may be suppressing sales\n\nSTRATEGIC RECOMMENDATIONS\n\u2022 Benchmark LA Downtown against top-performing peer stores for staffing and layout differences\n\u2022 Run a targeted local marketing campaign for the store's catchment area\n\nLOSS PREVENTION\nContinued underperformance will result in a $571 revenue gap over 90 days."
+      "recommendation": "ROOT CAUSE\nNet sales at LA Downtown are 57.0% below the cross-store baseline. Key categories and customer segments are underperforming.\n\nIMMEDIATE ACTIONS\n\u2022 Launch a flash promotion on top categories this week\n\u2022 Activate email/push campaigns targeting loyalty-tier customers in West\n\u2022 Review stock levels \u2014 stockouts may be suppressing sales\n\nSTRATEGIC RECOMMENDATIONS\n\u2022 Benchmark LA Downtown against top-performing peer stores for staffing and layout differences\n\u2022 Run a targeted local marketing campaign for the store's catchment area\n\nLOSS PREVENTION\nContinued underperformance will result in a $520 revenue gap over 90 days."
     },
     {
       "store_id": "STR-003",
@@ -374,26 +382,23 @@
       "zip_code": "60604",
       "metric": "return_rate",
       "actual": 0.0,
-      "baseline": 0.03,
+      "baseline": 0.04,
       "drift_pct": -100.0,
       "severity": "CRITICAL",
-      "net_sales": 3735.49,
-      "loss_30d": 4482.59,
-      "loss_60d": 8965.18,
-      "loss_90d": 13447.76,
+      "net_sales": 3215.26,
+      "loss_30d": 3858.31,
+      "loss_60d": 7716.62,
+      "loss_90d": 11574.94,
       "graph_context": {
         "category": [
-          "Electronics",
+          "Apparel",
           "Footwear"
         ],
         "loyalty": [
-          "Platinum",
-          "Bronze",
           "Silver"
         ],
         "promo_type": [
-          "Seasonal",
-          "Flash",
+          "Loyalty",
           "nan"
         ]
       },
@@ -405,25 +410,27 @@
       "address": "200 S Michigan Ave",
       "zip_code": "60604",
       "metric": "aov",
-      "actual": 1583.15,
-      "baseline": 276.27,
-      "drift_pct": 473.0,
+      "actual": 1590.95,
+      "baseline": 274.22,
+      "drift_pct": 480.2,
       "severity": "CRITICAL",
-      "net_sales": 3735.49,
-      "loss_30d": 10601.32,
-      "loss_60d": 21202.64,
-      "loss_90d": 31803.96,
+      "net_sales": 3215.26,
+      "loss_30d": 9263.81,
+      "loss_60d": 18527.61,
+      "loss_90d": 27791.42,
       "graph_context": {
         "loyalty": [
           "Bronze",
+          "Silver",
           "Gold"
         ],
         "promotion": [
-          "Valentine's Day Special"
+          "Valentine's Day Special",
+          "No Promotion",
+          "Christmas Special"
         ],
         "segment": [
-          "Wholesale",
-          "Retail"
+          "Wholesale"
         ],
         "channel": [
           "All"
@@ -437,28 +444,26 @@
       "address": "200 S Michigan Ave",
       "zip_code": "60604",
       "metric": "net_sales",
-      "actual": 3735.49,
-      "baseline": 809.45,
-      "drift_pct": 361.5,
+      "actual": 3215.26,
+      "baseline": 707.9,
+      "drift_pct": 354.2,
       "severity": "CRITICAL",
-      "net_sales": 3735.49,
-      "loss_30d": 13503.8,
-      "loss_60d": 27007.59,
-      "loss_90d": 40511.39,
+      "net_sales": 3215.26,
+      "loss_30d": 11388.45,
+      "loss_60d": 22776.9,
+      "loss_90d": 34165.35,
       "graph_context": {
         "category": [
           "Electronics",
-          "Sports & Fitness",
-          "Furniture"
+          "Sports & Fitness"
         ],
         "brand": [
-          "ComfortWork",
-          "StyleMax"
+          "GameForce"
         ],
         "loyalty": [
+          "Silver",
           "Gold",
-          "Platinum",
-          "Silver"
+          "Platinum"
         ],
         "region": [
           "Midwest"
@@ -473,23 +478,26 @@
       "zip_code": "77056",
       "metric": "return_rate",
       "actual": 0.0,
-      "baseline": 0.03,
+      "baseline": 0.04,
       "drift_pct": -100.0,
       "severity": "CRITICAL",
-      "net_sales": 514.32,
-      "loss_30d": 617.18,
-      "loss_60d": 1234.37,
-      "loss_90d": 1851.55,
+      "net_sales": 552.61,
+      "loss_30d": 663.13,
+      "loss_60d": 1326.26,
+      "loss_90d": 1989.4,
       "graph_context": {
         "category": [
-          "Home & Kitchen"
+          "Apparel",
+          "Electronics"
         ],
         "loyalty": [
-          "Silver",
-          "Gold"
+          "Gold",
+          "Bronze",
+          "Platinum"
         ],
         "promo_type": [
-          "Flash"
+          "Seasonal",
+          "Loyalty"
         ]
       },
       "recommendation": "Return rate is below baseline at Houston Galleria \u2014 product quality and customer satisfaction are strong. Sustain current quality controls."
@@ -500,21 +508,21 @@
       "address": "5085 Westheimer Rd",
       "zip_code": "77056",
       "metric": "aov",
-      "actual": 113.97,
-      "baseline": 276.27,
-      "drift_pct": -58.7,
+      "actual": 108.68,
+      "baseline": 274.22,
+      "drift_pct": -60.4,
       "severity": "CRITICAL",
-      "net_sales": 514.32,
-      "loss_30d": 181.14,
-      "loss_60d": 362.29,
-      "loss_90d": 543.43,
+      "net_sales": 552.61,
+      "loss_30d": 200.27,
+      "loss_60d": 400.53,
+      "loss_90d": 600.8,
       "graph_context": {
         "loyalty": [
-          "Platinum"
+          "Silver",
+          "Bronze"
         ],
         "promotion": [
-          "Loyalty Platinum Reward",
-          "No Promotion",
+          "Valentine's Day Special",
           "Christmas Special"
         ],
         "segment": [
@@ -525,42 +533,7 @@
           "All"
         ]
       },
-      "recommendation": "ROOT CAUSE\nAverage order value is 58.7% below baseline at Houston Galleria. Customers are purchasing fewer items per visit.\n\nIMMEDIATE ACTIONS\n\u2022 Launch bundle promotions linking top categories at checkout\n\u2022 Retrain staff on upsell scripts targeting loyalty-tier customers\n\u2022 Activate minimum-spend promotions to lift basket size\n\nSTRATEGIC RECOMMENDATIONS\n\u2022 Introduce loyalty-tier AOV targets \u2014 reward customers exceeding monthly spend thresholds\n\u2022 Analyse category affinity data for personalised cross-sell recommendations\n\nLOSS PREVENTION\nAn AOV shortfall of 58.7% costs $543 over 90 days."
-    },
-    {
-      "store_id": "STR-004",
-      "store_name": "Houston Galleria",
-      "address": "5085 Westheimer Rd",
-      "zip_code": "77056",
-      "metric": "discount_rate",
-      "actual": 6.73,
-      "baseline": 4.29,
-      "drift_pct": 56.8,
-      "severity": "CRITICAL",
-      "net_sales": 514.32,
-      "loss_30d": 262.92,
-      "loss_60d": 525.84,
-      "loss_90d": 788.76,
-      "graph_context": {
-        "category": [
-          "Grocery",
-          "Furniture",
-          "Footwear"
-        ],
-        "channel": [
-          "All"
-        ],
-        "promo_type": [
-          "Seasonal",
-          "Loyalty"
-        ],
-        "promotion": [
-          "Loyalty Gold Reward",
-          "No Promotion",
-          "Loyalty Platinum Reward"
-        ]
-      },
-      "recommendation": "ROOT CAUSE\nDiscount rate is 56.8% above baseline at Houston Galleria. Promotions are being applied too broadly, eroding net revenue.\n\nIMMEDIATE ACTIONS\n\u2022 Cap stackable promotions \u2014 disable overlapping discount combinations\n\u2022 Restrict discount eligibility to top loyalty tiers only\n\u2022 Set a per-transaction discount ceiling of 15%\n\nSTRATEGIC RECOMMENDATIONS\n\u2022 Redesign promotion calendar to space discount events 3+ weeks apart\n\u2022 Shift to personalised offers based on customer loyalty tier\n\nLOSS PREVENTION\nExcess discounting will cost $789 in 90 days."
+      "recommendation": "ROOT CAUSE\nAverage order value is 60.4% below baseline at Houston Galleria. Customers are purchasing fewer items per visit.\n\nIMMEDIATE ACTIONS\n\u2022 Launch bundle promotions linking top categories at checkout\n\u2022 Retrain staff on upsell scripts targeting loyalty-tier customers\n\u2022 Activate minimum-spend promotions to lift basket size\n\nSTRATEGIC RECOMMENDATIONS\n\u2022 Introduce loyalty-tier AOV targets \u2014 reward customers exceeding monthly spend thresholds\n\u2022 Analyse category affinity data for personalised cross-sell recommendations\n\nLOSS PREVENTION\nAn AOV shortfall of 60.4% costs $601 over 90 days."
     },
     {
       "store_id": "STR-005",
@@ -569,25 +542,25 @@
       "zip_code": "85050",
       "metric": "return_rate",
       "actual": 0.0,
-      "baseline": 0.03,
+      "baseline": 0.04,
       "drift_pct": -100.0,
       "severity": "CRITICAL",
-      "net_sales": 370.92,
-      "loss_30d": 445.1,
-      "loss_60d": 890.21,
-      "loss_90d": 1335.31,
+      "net_sales": 332.99,
+      "loss_30d": 399.59,
+      "loss_60d": 799.18,
+      "loss_90d": 1198.76,
       "graph_context": {
         "category": [
+          "Footwear",
           "Home & Kitchen",
-          "Apparel"
+          "Electronics"
         ],
         "loyalty": [
-          "Platinum"
+          "Bronze"
         ],
         "promo_type": [
-          "Seasonal",
-          "Loyalty",
-          "nan"
+          "Flash",
+          "Seasonal"
         ]
       },
       "recommendation": "Return rate is below baseline at Phoenix Desert Ridge \u2014 product quality and customer satisfaction are strong. Sustain current quality controls."
@@ -598,30 +571,31 @@
       "address": "21001 N Tatum Blvd",
       "zip_code": "85050",
       "metric": "aov",
-      "actual": 164.09,
-      "baseline": 276.27,
-      "drift_pct": -40.6,
+      "actual": 143.85,
+      "baseline": 274.22,
+      "drift_pct": -47.5,
       "severity": "CRITICAL",
-      "net_sales": 370.92,
-      "loss_30d": 90.36,
-      "loss_60d": 180.71,
-      "loss_90d": 271.07,
+      "net_sales": 332.99,
+      "loss_30d": 94.9,
+      "loss_60d": 189.8,
+      "loss_90d": 284.71,
       "graph_context": {
         "loyalty": [
           "Platinum"
         ],
         "promotion": [
-          "No Promotion"
+          "Valentine's Day Special",
+          "Christmas Special",
+          "Loyalty Platinum Reward"
         ],
         "segment": [
-          "Retail",
           "Wholesale"
         ],
         "channel": [
           "All"
         ]
       },
-      "recommendation": "ROOT CAUSE\nAverage order value is 40.6% below baseline at Phoenix Desert Ridge. Customers are purchasing fewer items per visit.\n\nIMMEDIATE ACTIONS\n\u2022 Launch bundle promotions linking top categories at checkout\n\u2022 Retrain staff on upsell scripts targeting loyalty-tier customers\n\u2022 Activate minimum-spend promotions to lift basket size\n\nSTRATEGIC RECOMMENDATIONS\n\u2022 Introduce loyalty-tier AOV targets \u2014 reward customers exceeding monthly spend thresholds\n\u2022 Analyse category affinity data for personalised cross-sell recommendations\n\nLOSS PREVENTION\nAn AOV shortfall of 40.6% costs $271 over 90 days."
+      "recommendation": "ROOT CAUSE\nAverage order value is 47.5% below baseline at Phoenix Desert Ridge. Customers are purchasing fewer items per visit.\n\nIMMEDIATE ACTIONS\n\u2022 Launch bundle promotions linking top categories at checkout\n\u2022 Retrain staff on upsell scripts targeting loyalty-tier customers\n\u2022 Activate minimum-spend promotions to lift basket size\n\nSTRATEGIC RECOMMENDATIONS\n\u2022 Introduce loyalty-tier AOV targets \u2014 reward customers exceeding monthly spend thresholds\n\u2022 Analyse category affinity data for personalised cross-sell recommendations\n\nLOSS PREVENTION\nAn AOV shortfall of 47.5% costs $285 over 90 days."
     },
     {
       "store_id": "STR-005",
@@ -630,149 +604,16 @@
       "zip_code": "85050",
       "metric": "discount_rate",
       "actual": 0.0,
-      "baseline": 4.29,
+      "baseline": 4.39,
       "drift_pct": -100.0,
       "severity": "CRITICAL",
-      "net_sales": 370.92,
-      "loss_30d": 333.83,
-      "loss_60d": 667.66,
-      "loss_90d": 1001.48,
-      "graph_context": {
-        "category": [
-          "Electronics"
-        ],
-        "channel": [
-          "All"
-        ],
-        "promo_type": [
-          "Flash",
-          "Loyalty",
-          "Seasonal"
-        ],
-        "promotion": [
-          "Loyalty Gold Reward",
-          "No Promotion",
-          "Easter Weekend"
-        ]
-      },
-      "recommendation": "Discount rate is below baseline at Phoenix Desert Ridge \u2014 promotions are well-controlled. Monitor to ensure discount reduction is not suppressing conversion rates."
-    },
-    {
-      "store_id": "STR-005",
-      "store_name": "Phoenix Desert Ridge",
-      "address": "21001 N Tatum Blvd",
-      "zip_code": "85050",
-      "metric": "net_sales",
-      "actual": 370.92,
-      "baseline": 809.45,
-      "drift_pct": -54.2,
-      "severity": "CRITICAL",
-      "net_sales": 370.92,
-      "loss_30d": 201.04,
-      "loss_60d": 402.08,
-      "loss_90d": 603.12,
+      "net_sales": 332.99,
+      "loss_30d": 299.69,
+      "loss_60d": 599.38,
+      "loss_90d": 899.07,
       "graph_context": {
         "category": [
           "Furniture",
-          "Sports & Fitness",
-          "Apparel"
-        ],
-        "brand": [
-          "GameForce",
-          "StyleMax"
-        ],
-        "loyalty": [
-          "Silver",
-          "Platinum"
-        ],
-        "region": [
-          "West"
-        ]
-      },
-      "recommendation": "ROOT CAUSE\nNet sales at Phoenix Desert Ridge are 54.2% below the cross-store baseline. Key categories and customer segments are underperforming.\n\nIMMEDIATE ACTIONS\n\u2022 Launch a flash promotion on top categories this week\n\u2022 Activate email/push campaigns targeting loyalty-tier customers in West\n\u2022 Review stock levels \u2014 stockouts may be suppressing sales\n\nSTRATEGIC RECOMMENDATIONS\n\u2022 Benchmark Phoenix Desert Ridge against top-performing peer stores for staffing and layout differences\n\u2022 Run a targeted local marketing campaign for the store's catchment area\n\nLOSS PREVENTION\nContinued underperformance will result in a $603 revenue gap over 90 days."
-    },
-    {
-      "store_id": "STR-006",
-      "store_name": "Philadelphia Center",
-      "address": "1500 Market St",
-      "zip_code": "19102",
-      "metric": "return_rate",
-      "actual": 0.0,
-      "baseline": 0.03,
-      "drift_pct": -100.0,
-      "severity": "CRITICAL",
-      "net_sales": 469.96,
-      "loss_30d": 563.95,
-      "loss_60d": 1127.9,
-      "loss_90d": 1691.86,
-      "graph_context": {
-        "category": [
-          "Home & Kitchen",
-          "Footwear",
-          "Electronics"
-        ],
-        "loyalty": [
-          "Platinum",
-          "Bronze"
-        ],
-        "promo_type": [
-          "Flash"
-        ]
-      },
-      "recommendation": "Return rate is below baseline at Philadelphia Center \u2014 product quality and customer satisfaction are strong. Sustain current quality controls."
-    },
-    {
-      "store_id": "STR-006",
-      "store_name": "Philadelphia Center",
-      "address": "1500 Market St",
-      "zip_code": "19102",
-      "metric": "aov",
-      "actual": 103.13,
-      "baseline": 276.27,
-      "drift_pct": -62.7,
-      "severity": "CRITICAL",
-      "net_sales": 469.96,
-      "loss_30d": 176.8,
-      "loss_60d": 353.6,
-      "loss_90d": 530.4,
-      "graph_context": {
-        "loyalty": [
-          "Bronze",
-          "Silver",
-          "Platinum"
-        ],
-        "promotion": [
-          "No Promotion",
-          "Christmas Special",
-          "Valentine's Day Special"
-        ],
-        "segment": [
-          "Wholesale",
-          "Retail"
-        ],
-        "channel": [
-          "All"
-        ]
-      },
-      "recommendation": "ROOT CAUSE\nAverage order value is 62.7% below baseline at Philadelphia Center. Customers are purchasing fewer items per visit.\n\nIMMEDIATE ACTIONS\n\u2022 Launch bundle promotions linking top categories at checkout\n\u2022 Retrain staff on upsell scripts targeting loyalty-tier customers\n\u2022 Activate minimum-spend promotions to lift basket size\n\nSTRATEGIC RECOMMENDATIONS\n\u2022 Introduce loyalty-tier AOV targets \u2014 reward customers exceeding monthly spend thresholds\n\u2022 Analyse category affinity data for personalised cross-sell recommendations\n\nLOSS PREVENTION\nAn AOV shortfall of 62.7% costs $530 over 90 days."
-    },
-    {
-      "store_id": "STR-006",
-      "store_name": "Philadelphia Center",
-      "address": "1500 Market St",
-      "zip_code": "19102",
-      "metric": "discount_rate",
-      "actual": 2.24,
-      "baseline": 4.29,
-      "drift_pct": -47.8,
-      "severity": "CRITICAL",
-      "net_sales": 469.96,
-      "loss_30d": 202.18,
-      "loss_60d": 404.35,
-      "loss_90d": 606.53,
-      "graph_context": {
-        "category": [
-          "Electronics",
           "Footwear"
         ],
         "channel": [
@@ -783,42 +624,143 @@
           "nan"
         ],
         "promotion": [
-          "Loyalty Platinum Reward"
+          "Easter Weekend",
+          "Loyalty Platinum Reward",
+          "No Promotion"
         ]
       },
-      "recommendation": "Discount rate is below baseline at Philadelphia Center \u2014 promotions are well-controlled. Monitor to ensure discount reduction is not suppressing conversion rates."
+      "recommendation": "Discount rate is below baseline at Phoenix Desert Ridge \u2014 promotions are well-controlled. Monitor to ensure discount reduction is not suppressing conversion rates."
+    },
+    {
+      "store_id": "STR-005",
+      "store_name": "Phoenix Desert Ridge",
+      "address": "21001 N Tatum Blvd",
+      "zip_code": "85050",
+      "metric": "net_sales",
+      "actual": 332.99,
+      "baseline": 707.9,
+      "drift_pct": -53.0,
+      "severity": "CRITICAL",
+      "net_sales": 332.99,
+      "loss_30d": 176.48,
+      "loss_60d": 352.97,
+      "loss_90d": 529.45,
+      "graph_context": {
+        "category": [
+          "Electronics",
+          "Furniture"
+        ],
+        "brand": [
+          "ComfortWork",
+          "NatureBrew"
+        ],
+        "loyalty": [
+          "Silver",
+          "Platinum",
+          "Gold"
+        ],
+        "region": [
+          "West"
+        ]
+      },
+      "recommendation": "ROOT CAUSE\nNet sales at Phoenix Desert Ridge are 53.0% below the cross-store baseline. Key categories and customer segments are underperforming.\n\nIMMEDIATE ACTIONS\n\u2022 Launch a flash promotion on top categories this week\n\u2022 Activate email/push campaigns targeting loyalty-tier customers in West\n\u2022 Review stock levels \u2014 stockouts may be suppressing sales\n\nSTRATEGIC RECOMMENDATIONS\n\u2022 Benchmark Phoenix Desert Ridge against top-performing peer stores for staffing and layout differences\n\u2022 Run a targeted local marketing campaign for the store's catchment area\n\nLOSS PREVENTION\nContinued underperformance will result in a $529 revenue gap over 90 days."
     },
     {
       "store_id": "STR-006",
       "store_name": "Philadelphia Center",
       "address": "1500 Market St",
       "zip_code": "19102",
-      "metric": "net_sales",
-      "actual": 469.96,
-      "baseline": 809.45,
-      "drift_pct": -41.9,
+      "metric": "return_rate",
+      "actual": 0.0,
+      "baseline": 0.04,
+      "drift_pct": -100.0,
       "severity": "CRITICAL",
-      "net_sales": 469.96,
-      "loss_30d": 196.91,
-      "loss_60d": 393.83,
-      "loss_90d": 590.74,
+      "net_sales": 425.02,
+      "loss_30d": 510.02,
+      "loss_60d": 1020.05,
+      "loss_90d": 1530.07,
       "graph_context": {
         "category": [
-          "Grocery"
-        ],
-        "brand": [
-          "NatureBrew",
-          "ComfortWork",
-          "StyleMax"
+          "Home & Kitchen",
+          "Apparel"
         ],
         "loyalty": [
+          "Silver",
+          "Bronze",
           "Platinum"
         ],
-        "region": [
-          "Northeast"
+        "promo_type": [
+          "Loyalty",
+          "Flash",
+          "Seasonal"
         ]
       },
-      "recommendation": "ROOT CAUSE\nNet sales at Philadelphia Center are 41.9% below the cross-store baseline. Key categories and customer segments are underperforming.\n\nIMMEDIATE ACTIONS\n\u2022 Launch a flash promotion on top categories this week\n\u2022 Activate email/push campaigns targeting loyalty-tier customers in Northeast\n\u2022 Review stock levels \u2014 stockouts may be suppressing sales\n\nSTRATEGIC RECOMMENDATIONS\n\u2022 Benchmark Philadelphia Center against top-performing peer stores for staffing and layout differences\n\u2022 Run a targeted local marketing campaign for the store's catchment area\n\nLOSS PREVENTION\nContinued underperformance will result in a $591 revenue gap over 90 days."
+      "recommendation": "Return rate is below baseline at Philadelphia Center \u2014 product quality and customer satisfaction are strong. Sustain current quality controls."
+    },
+    {
+      "store_id": "STR-006",
+      "store_name": "Philadelphia Center",
+      "address": "1500 Market St",
+      "zip_code": "19102",
+      "metric": "aov",
+      "actual": 123.93,
+      "baseline": 274.22,
+      "drift_pct": -54.8,
+      "severity": "CRITICAL",
+      "net_sales": 425.02,
+      "loss_30d": 139.75,
+      "loss_60d": 279.49,
+      "loss_90d": 419.24,
+      "graph_context": {
+        "loyalty": [
+          "Bronze"
+        ],
+        "promotion": [
+          "Valentine's Day Special",
+          "No Promotion"
+        ],
+        "segment": [
+          "Retail"
+        ],
+        "channel": [
+          "All"
+        ]
+      },
+      "recommendation": "ROOT CAUSE\nAverage order value is 54.8% below baseline at Philadelphia Center. Customers are purchasing fewer items per visit.\n\nIMMEDIATE ACTIONS\n\u2022 Launch bundle promotions linking top categories at checkout\n\u2022 Retrain staff on upsell scripts targeting loyalty-tier customers\n\u2022 Activate minimum-spend promotions to lift basket size\n\nSTRATEGIC RECOMMENDATIONS\n\u2022 Introduce loyalty-tier AOV targets \u2014 reward customers exceeding monthly spend thresholds\n\u2022 Analyse category affinity data for personalised cross-sell recommendations\n\nLOSS PREVENTION\nAn AOV shortfall of 54.8% costs $419 over 90 days."
+    },
+    {
+      "store_id": "STR-006",
+      "store_name": "Philadelphia Center",
+      "address": "1500 Market St",
+      "zip_code": "19102",
+      "metric": "discount_rate",
+      "actual": 2.23,
+      "baseline": 4.39,
+      "drift_pct": -49.2,
+      "severity": "CRITICAL",
+      "net_sales": 425.02,
+      "loss_30d": 188.2,
+      "loss_60d": 376.4,
+      "loss_90d": 564.6,
+      "graph_context": {
+        "category": [
+          "Electronics",
+          "Footwear",
+          "Grocery"
+        ],
+        "channel": [
+          "All"
+        ],
+        "promo_type": [
+          "Loyalty",
+          "nan",
+          "Flash"
+        ],
+        "promotion": [
+          "No Promotion"
+        ]
+      },
+      "recommendation": "Discount rate is below baseline at Philadelphia Center \u2014 promotions are well-controlled. Monitor to ensure discount reduction is not suppressing conversion rates."
     },
     {
       "store_id": "STR-007",
@@ -827,24 +769,22 @@
       "zip_code": "78205",
       "metric": "return_rate",
       "actual": 0.0,
-      "baseline": 0.03,
+      "baseline": 0.04,
       "drift_pct": -100.0,
       "severity": "CRITICAL",
-      "net_sales": 331.41,
-      "loss_30d": 397.69,
-      "loss_60d": 795.38,
-      "loss_90d": 1193.08,
+      "net_sales": 266.85,
+      "loss_30d": 320.22,
+      "loss_60d": 640.44,
+      "loss_90d": 960.66,
       "graph_context": {
         "category": [
-          "Apparel",
-          "Home & Kitchen",
-          "Sports & Fitness"
+          "Home & Kitchen"
         ],
         "loyalty": [
-          "Silver"
+          "Platinum",
+          "Gold"
         ],
         "promo_type": [
-          "Flash",
           "Loyalty"
         ]
       },
@@ -856,30 +796,32 @@
       "address": "849 E Commerce St",
       "zip_code": "78205",
       "metric": "aov",
-      "actual": 63.59,
-      "baseline": 276.27,
-      "drift_pct": -77.0,
+      "actual": 87.4,
+      "baseline": 274.22,
+      "drift_pct": -68.1,
       "severity": "CRITICAL",
-      "net_sales": 331.41,
-      "loss_30d": 153.11,
-      "loss_60d": 306.22,
-      "loss_90d": 459.33,
+      "net_sales": 266.85,
+      "loss_30d": 109.03,
+      "loss_60d": 218.07,
+      "loss_90d": 327.1,
       "graph_context": {
         "loyalty": [
+          "Bronze",
+          "Gold",
           "Silver"
         ],
         "promotion": [
-          "Christmas Special"
+          "Loyalty Platinum Reward",
+          "No Promotion"
         ],
         "segment": [
-          "Retail",
-          "Wholesale"
+          "Retail"
         ],
         "channel": [
           "All"
         ]
       },
-      "recommendation": "ROOT CAUSE\nAverage order value is 77.0% below baseline at San Antonio Riverwalk. Customers are purchasing fewer items per visit.\n\nIMMEDIATE ACTIONS\n\u2022 Launch bundle promotions linking top categories at checkout\n\u2022 Retrain staff on upsell scripts targeting loyalty-tier customers\n\u2022 Activate minimum-spend promotions to lift basket size\n\nSTRATEGIC RECOMMENDATIONS\n\u2022 Introduce loyalty-tier AOV targets \u2014 reward customers exceeding monthly spend thresholds\n\u2022 Analyse category affinity data for personalised cross-sell recommendations\n\nLOSS PREVENTION\nAn AOV shortfall of 77.0% costs $459 over 90 days."
+      "recommendation": "ROOT CAUSE\nAverage order value is 68.1% below baseline at San Antonio Riverwalk. Customers are purchasing fewer items per visit.\n\nIMMEDIATE ACTIONS\n\u2022 Launch bundle promotions linking top categories at checkout\n\u2022 Retrain staff on upsell scripts targeting loyalty-tier customers\n\u2022 Activate minimum-spend promotions to lift basket size\n\nSTRATEGIC RECOMMENDATIONS\n\u2022 Introduce loyalty-tier AOV targets \u2014 reward customers exceeding monthly spend thresholds\n\u2022 Analyse category affinity data for personalised cross-sell recommendations\n\nLOSS PREVENTION\nAn AOV shortfall of 68.1% costs $327 over 90 days."
     },
     {
       "store_id": "STR-007",
@@ -887,29 +829,32 @@
       "address": "849 E Commerce St",
       "zip_code": "78205",
       "metric": "net_sales",
-      "actual": 331.41,
-      "baseline": 809.45,
-      "drift_pct": -59.1,
+      "actual": 266.85,
+      "baseline": 707.9,
+      "drift_pct": -62.3,
       "severity": "CRITICAL",
-      "net_sales": 331.41,
-      "loss_30d": 195.86,
-      "loss_60d": 391.73,
-      "loss_90d": 587.59,
+      "net_sales": 266.85,
+      "loss_30d": 166.25,
+      "loss_60d": 332.5,
+      "loss_90d": 498.74,
       "graph_context": {
         "category": [
+          "Sports & Fitness",
           "Grocery"
         ],
         "brand": [
-          "GameForce"
+          "StyleMax"
         ],
         "loyalty": [
+          "Platinum",
+          "Silver",
           "Gold"
         ],
         "region": [
           "South"
         ]
       },
-      "recommendation": "ROOT CAUSE\nNet sales at San Antonio Riverwalk are 59.1% below the cross-store baseline. Key categories and customer segments are underperforming.\n\nIMMEDIATE ACTIONS\n\u2022 Launch a flash promotion on top categories this week\n\u2022 Activate email/push campaigns targeting loyalty-tier customers in South\n\u2022 Review stock levels \u2014 stockouts may be suppressing sales\n\nSTRATEGIC RECOMMENDATIONS\n\u2022 Benchmark San Antonio Riverwalk against top-performing peer stores for staffing and layout differences\n\u2022 Run a targeted local marketing campaign for the store's catchment area\n\nLOSS PREVENTION\nContinued underperformance will result in a $588 revenue gap over 90 days."
+      "recommendation": "ROOT CAUSE\nNet sales at San Antonio Riverwalk are 62.3% below the cross-store baseline. Key categories and customer segments are underperforming.\n\nIMMEDIATE ACTIONS\n\u2022 Launch a flash promotion on top categories this week\n\u2022 Activate email/push campaigns targeting loyalty-tier customers in South\n\u2022 Review stock levels \u2014 stockouts may be suppressing sales\n\nSTRATEGIC RECOMMENDATIONS\n\u2022 Benchmark San Antonio Riverwalk against top-performing peer stores for staffing and layout differences\n\u2022 Run a targeted local marketing campaign for the store's catchment area\n\nLOSS PREVENTION\nContinued underperformance will result in a $499 revenue gap over 90 days."
     },
     {
       "store_id": "STR-008",
@@ -918,26 +863,23 @@
       "zip_code": "98101",
       "metric": "return_rate",
       "actual": 0.0,
-      "baseline": 0.03,
+      "baseline": 0.04,
       "drift_pct": -100.0,
       "severity": "CRITICAL",
-      "net_sales": 238.94,
-      "loss_30d": 286.73,
-      "loss_60d": 573.46,
-      "loss_90d": 860.18,
+      "net_sales": 259.34,
+      "loss_30d": 311.21,
+      "loss_60d": 622.42,
+      "loss_90d": 933.62,
       "graph_context": {
         "category": [
-          "Apparel",
-          "Electronics"
+          "Sports & Fitness"
         ],
         "loyalty": [
           "Bronze",
-          "Silver",
-          "Gold"
+          "Silver"
         ],
         "promo_type": [
-          "nan",
-          "Flash"
+          "nan"
         ]
       },
       "recommendation": "Return rate is below baseline at Seattle Capitol Hill \u2014 product quality and customer satisfaction are strong. Sustain current quality controls."
@@ -948,30 +890,32 @@
       "address": "400 Pine St",
       "zip_code": "98101",
       "metric": "aov",
-      "actual": 83.22,
-      "baseline": 276.27,
-      "drift_pct": -69.9,
+      "actual": 120.8,
+      "baseline": 274.22,
+      "drift_pct": -55.9,
       "severity": "CRITICAL",
-      "net_sales": 238.94,
-      "loss_30d": 100.21,
-      "loss_60d": 200.42,
-      "loss_90d": 300.63,
+      "net_sales": 259.34,
+      "loss_30d": 86.98,
+      "loss_60d": 173.97,
+      "loss_90d": 260.95,
       "graph_context": {
         "loyalty": [
-          "Gold"
+          "Gold",
+          "Platinum"
         ],
         "promotion": [
-          "Christmas Special"
+          "Loyalty Platinum Reward",
+          "Valentine's Day Special"
         ],
         "segment": [
-          "Wholesale",
-          "Retail"
+          "Retail",
+          "Wholesale"
         ],
         "channel": [
           "All"
         ]
       },
-      "recommendation": "ROOT CAUSE\nAverage order value is 69.9% below baseline at Seattle Capitol Hill. Customers are purchasing fewer items per visit.\n\nIMMEDIATE ACTIONS\n\u2022 Launch bundle promotions linking top categories at checkout\n\u2022 Retrain staff on upsell scripts targeting loyalty-tier customers\n\u2022 Activate minimum-spend promotions to lift basket size\n\nSTRATEGIC RECOMMENDATIONS\n\u2022 Introduce loyalty-tier AOV targets \u2014 reward customers exceeding monthly spend thresholds\n\u2022 Analyse category affinity data for personalised cross-sell recommendations\n\nLOSS PREVENTION\nAn AOV shortfall of 69.9% costs $301 over 90 days."
+      "recommendation": "ROOT CAUSE\nAverage order value is 55.9% below baseline at Seattle Capitol Hill. Customers are purchasing fewer items per visit.\n\nIMMEDIATE ACTIONS\n\u2022 Launch bundle promotions linking top categories at checkout\n\u2022 Retrain staff on upsell scripts targeting loyalty-tier customers\n\u2022 Activate minimum-spend promotions to lift basket size\n\nSTRATEGIC RECOMMENDATIONS\n\u2022 Introduce loyalty-tier AOV targets \u2014 reward customers exceeding monthly spend thresholds\n\u2022 Analyse category affinity data for personalised cross-sell recommendations\n\nLOSS PREVENTION\nAn AOV shortfall of 55.9% costs $261 over 90 days."
     },
     {
       "store_id": "STR-008",
@@ -980,28 +924,27 @@
       "zip_code": "98101",
       "metric": "discount_rate",
       "actual": 0.0,
-      "baseline": 4.29,
+      "baseline": 4.39,
       "drift_pct": -100.0,
       "severity": "CRITICAL",
-      "net_sales": 238.94,
-      "loss_30d": 215.05,
-      "loss_60d": 430.09,
-      "loss_90d": 645.14,
+      "net_sales": 259.34,
+      "loss_30d": 233.41,
+      "loss_60d": 466.81,
+      "loss_90d": 700.22,
       "graph_context": {
         "category": [
-          "Electronics",
-          "Grocery",
-          "Furniture"
+          "Grocery"
         ],
         "channel": [
           "All"
         ],
         "promo_type": [
-          "nan"
+          "Flash"
         ],
         "promotion": [
-          "Loyalty Gold Reward",
-          "No Promotion"
+          "Loyalty Platinum Reward",
+          "No Promotion",
+          "Loyalty Gold Reward"
         ]
       },
       "recommendation": "Discount rate is below baseline at Seattle Capitol Hill \u2014 promotions are well-controlled. Monitor to ensure discount reduction is not suppressing conversion rates."
@@ -1012,31 +955,32 @@
       "address": "400 Pine St",
       "zip_code": "98101",
       "metric": "net_sales",
-      "actual": 238.94,
-      "baseline": 809.45,
-      "drift_pct": -70.5,
+      "actual": 259.34,
+      "baseline": 707.9,
+      "drift_pct": -63.4,
       "severity": "CRITICAL",
-      "net_sales": 238.94,
-      "loss_30d": 168.45,
-      "loss_60d": 336.91,
-      "loss_90d": 505.36,
+      "net_sales": 259.34,
+      "loss_30d": 164.42,
+      "loss_60d": 328.84,
+      "loss_90d": 493.26,
       "graph_context": {
         "category": [
-          "Grocery",
-          "Sports & Fitness",
-          "Electronics"
+          "Apparel",
+          "Electronics",
+          "Furniture"
         ],
         "brand": [
           "ComfortWork"
         ],
         "loyalty": [
-          "Silver"
+          "Gold",
+          "Platinum"
         ],
         "region": [
           "West"
         ]
       },
-      "recommendation": "ROOT CAUSE\nNet sales at Seattle Capitol Hill are 70.5% below the cross-store baseline. Key categories and customer segments are underperforming.\n\nIMMEDIATE ACTIONS\n\u2022 Launch a flash promotion on top categories this week\n\u2022 Activate email/push campaigns targeting loyalty-tier customers in West\n\u2022 Review stock levels \u2014 stockouts may be suppressing sales\n\nSTRATEGIC RECOMMENDATIONS\n\u2022 Benchmark Seattle Capitol Hill against top-performing peer stores for staffing and layout differences\n\u2022 Run a targeted local marketing campaign for the store's catchment area\n\nLOSS PREVENTION\nContinued underperformance will result in a $505 revenue gap over 90 days."
+      "recommendation": "ROOT CAUSE\nNet sales at Seattle Capitol Hill are 63.4% below the cross-store baseline. Key categories and customer segments are underperforming.\n\nIMMEDIATE ACTIONS\n\u2022 Launch a flash promotion on top categories this week\n\u2022 Activate email/push campaigns targeting loyalty-tier customers in West\n\u2022 Review stock levels \u2014 stockouts may be suppressing sales\n\nSTRATEGIC RECOMMENDATIONS\n\u2022 Benchmark Seattle Capitol Hill against top-performing peer stores for staffing and layout differences\n\u2022 Run a targeted local marketing campaign for the store's catchment area\n\nLOSS PREVENTION\nContinued underperformance will result in a $493 revenue gap over 90 days."
     },
     {
       "store_id": "STR-009",
@@ -1045,24 +989,26 @@
       "zip_code": "80202",
       "metric": "return_rate",
       "actual": 0.0,
-      "baseline": 0.03,
+      "baseline": 0.04,
       "drift_pct": -100.0,
       "severity": "CRITICAL",
-      "net_sales": 322.97,
-      "loss_30d": 387.56,
-      "loss_60d": 775.13,
-      "loss_90d": 1162.69,
+      "net_sales": 294.5,
+      "loss_30d": 353.4,
+      "loss_60d": 706.8,
+      "loss_90d": 1060.2,
       "graph_context": {
         "category": [
-          "Sports & Fitness",
-          "Home & Kitchen",
-          "Electronics"
+          "Electronics",
+          "Sports & Fitness"
         ],
         "loyalty": [
+          "Platinum",
+          "Silver",
           "Gold"
         ],
         "promo_type": [
-          "Loyalty"
+          "Flash",
+          "nan"
         ]
       },
       "recommendation": "Return rate is below baseline at Denver Union Station \u2014 product quality and customer satisfaction are strong. Sustain current quality controls."
@@ -1072,32 +1018,67 @@
       "store_name": "Denver Union Station",
       "address": "1701 Wynkoop St",
       "zip_code": "80202",
-      "metric": "discount_rate",
-      "actual": 13.78,
-      "baseline": 4.29,
-      "drift_pct": 221.1,
+      "metric": "aov",
+      "actual": 162.11,
+      "baseline": 274.22,
+      "drift_pct": -40.9,
       "severity": "CRITICAL",
-      "net_sales": 322.97,
-      "loss_30d": 642.68,
-      "loss_60d": 1285.36,
-      "loss_90d": 1928.03,
+      "net_sales": 294.5,
+      "loss_30d": 72.27,
+      "loss_60d": 144.54,
+      "loss_90d": 216.81,
+      "graph_context": {
+        "loyalty": [
+          "Gold",
+          "Platinum",
+          "Bronze"
+        ],
+        "promotion": [
+          "Loyalty Platinum Reward",
+          "No Promotion"
+        ],
+        "segment": [
+          "Retail",
+          "Wholesale"
+        ],
+        "channel": [
+          "All"
+        ]
+      },
+      "recommendation": "ROOT CAUSE\nAverage order value is 40.9% below baseline at Denver Union Station. Customers are purchasing fewer items per visit.\n\nIMMEDIATE ACTIONS\n\u2022 Launch bundle promotions linking top categories at checkout\n\u2022 Retrain staff on upsell scripts targeting loyalty-tier customers\n\u2022 Activate minimum-spend promotions to lift basket size\n\nSTRATEGIC RECOMMENDATIONS\n\u2022 Introduce loyalty-tier AOV targets \u2014 reward customers exceeding monthly spend thresholds\n\u2022 Analyse category affinity data for personalised cross-sell recommendations\n\nLOSS PREVENTION\nAn AOV shortfall of 40.9% costs $217 over 90 days."
+    },
+    {
+      "store_id": "STR-009",
+      "store_name": "Denver Union Station",
+      "address": "1701 Wynkoop St",
+      "zip_code": "80202",
+      "metric": "discount_rate",
+      "actual": 9.34,
+      "baseline": 4.39,
+      "drift_pct": 112.6,
+      "severity": "CRITICAL",
+      "net_sales": 294.5,
+      "loss_30d": 298.45,
+      "loss_60d": 596.89,
+      "loss_90d": 895.34,
       "graph_context": {
         "category": [
           "Electronics",
-          "Grocery"
+          "Furniture"
         ],
         "channel": [
           "All"
         ],
         "promo_type": [
+          "Loyalty",
           "nan",
-          "Loyalty"
+          "Flash"
         ],
         "promotion": [
-          "Easter Weekend"
+          "No Promotion"
         ]
       },
-      "recommendation": "ROOT CAUSE\nDiscount rate is 221.1% above baseline at Denver Union Station. Promotions are being applied too broadly, eroding net revenue.\n\nIMMEDIATE ACTIONS\n\u2022 Cap stackable promotions \u2014 disable overlapping discount combinations\n\u2022 Restrict discount eligibility to top loyalty tiers only\n\u2022 Set a per-transaction discount ceiling of 15%\n\nSTRATEGIC RECOMMENDATIONS\n\u2022 Redesign promotion calendar to space discount events 3+ weeks apart\n\u2022 Shift to personalised offers based on customer loyalty tier\n\nLOSS PREVENTION\nExcess discounting will cost $1,928 in 90 days."
+      "recommendation": "ROOT CAUSE\nDiscount rate is 112.6% above baseline at Denver Union Station. Promotions are being applied too broadly, eroding net revenue.\n\nIMMEDIATE ACTIONS\n\u2022 Cap stackable promotions \u2014 disable overlapping discount combinations\n\u2022 Restrict discount eligibility to top loyalty tiers only\n\u2022 Set a per-transaction discount ceiling of 15%\n\nSTRATEGIC RECOMMENDATIONS\n\u2022 Redesign promotion calendar to space discount events 3+ weeks apart\n\u2022 Shift to personalised offers based on customer loyalty tier\n\nLOSS PREVENTION\nExcess discounting will cost $895 in 90 days."
     },
     {
       "store_id": "STR-009",
@@ -1105,30 +1086,34 @@
       "address": "1701 Wynkoop St",
       "zip_code": "80202",
       "metric": "net_sales",
-      "actual": 322.97,
-      "baseline": 809.45,
-      "drift_pct": -60.1,
+      "actual": 294.5,
+      "baseline": 707.9,
+      "drift_pct": -58.4,
       "severity": "CRITICAL",
-      "net_sales": 322.97,
-      "loss_30d": 194.1,
-      "loss_60d": 388.21,
-      "loss_90d": 582.31,
+      "net_sales": 294.5,
+      "loss_30d": 171.99,
+      "loss_60d": 343.98,
+      "loss_90d": 515.96,
       "graph_context": {
         "category": [
-          "Grocery"
+          "Grocery",
+          "Furniture",
+          "Sports & Fitness"
         ],
         "brand": [
-          "NatureBrew",
-          "GameForce"
+          "GameForce",
+          "StyleMax"
         ],
         "loyalty": [
-          "Gold"
+          "Platinum",
+          "Gold",
+          "Silver"
         ],
         "region": [
           "West"
         ]
       },
-      "recommendation": "ROOT CAUSE\nNet sales at Denver Union Station are 60.1% below the cross-store baseline. Key categories and customer segments are underperforming.\n\nIMMEDIATE ACTIONS\n\u2022 Launch a flash promotion on top categories this week\n\u2022 Activate email/push campaigns targeting loyalty-tier customers in West\n\u2022 Review stock levels \u2014 stockouts may be suppressing sales\n\nSTRATEGIC RECOMMENDATIONS\n\u2022 Benchmark Denver Union Station against top-performing peer stores for staffing and layout differences\n\u2022 Run a targeted local marketing campaign for the store's catchment area\n\nLOSS PREVENTION\nContinued underperformance will result in a $582 revenue gap over 90 days."
+      "recommendation": "ROOT CAUSE\nNet sales at Denver Union Station are 58.4% below the cross-store baseline. Key categories and customer segments are underperforming.\n\nIMMEDIATE ACTIONS\n\u2022 Launch a flash promotion on top categories this week\n\u2022 Activate email/push campaigns targeting loyalty-tier customers in West\n\u2022 Review stock levels \u2014 stockouts may be suppressing sales\n\nSTRATEGIC RECOMMENDATIONS\n\u2022 Benchmark Denver Union Station against top-performing peer stores for staffing and layout differences\n\u2022 Run a targeted local marketing campaign for the store's catchment area\n\nLOSS PREVENTION\nContinued underperformance will result in a $516 revenue gap over 90 days."
     },
     {
       "store_id": "STR-010",
@@ -1137,23 +1122,24 @@
       "zip_code": "\u2014",
       "metric": "return_rate",
       "actual": 0.0,
-      "baseline": 0.03,
+      "baseline": 0.04,
       "drift_pct": -100.0,
       "severity": "CRITICAL",
-      "net_sales": 408.07,
-      "loss_30d": 489.68,
-      "loss_60d": 979.37,
-      "loss_90d": 1469.05,
+      "net_sales": 360.34,
+      "loss_30d": 432.41,
+      "loss_60d": 864.82,
+      "loss_90d": 1297.22,
       "graph_context": {
         "category": [
-          "Home & Kitchen"
+          "Electronics"
         ],
         "loyalty": [
+          "Bronze",
           "Gold",
-          "Silver"
+          "Platinum"
         ],
         "promo_type": [
-          "Flash"
+          "nan"
         ]
       },
       "recommendation": "Return rate is below baseline at Online Store \u2014 product quality and customer satisfaction are strong. Sustain current quality controls."
@@ -1164,30 +1150,33 @@
       "address": "\u2014",
       "zip_code": "\u2014",
       "metric": "aov",
-      "actual": 109.94,
-      "baseline": 276.27,
-      "drift_pct": -60.2,
+      "actual": 99.85,
+      "baseline": 274.22,
+      "drift_pct": -63.6,
       "severity": "CRITICAL",
-      "net_sales": 408.07,
-      "loss_30d": 147.39,
-      "loss_60d": 294.79,
-      "loss_90d": 442.18,
+      "net_sales": 360.34,
+      "loss_30d": 137.51,
+      "loss_60d": 275.01,
+      "loss_90d": 412.52,
       "graph_context": {
         "loyalty": [
+          "Silver",
+          "Bronze",
           "Gold"
         ],
         "promotion": [
+          "Christmas Special",
           "Valentine's Day Special",
-          "No Promotion"
+          "Loyalty Platinum Reward"
         ],
         "segment": [
-          "Wholesale"
+          "Retail"
         ],
         "channel": [
           "All"
         ]
       },
-      "recommendation": "ROOT CAUSE\nAverage order value is 60.2% below baseline at Online Store. Customers are purchasing fewer items per visit.\n\nIMMEDIATE ACTIONS\n\u2022 Launch bundle promotions linking top categories at checkout\n\u2022 Retrain staff on upsell scripts targeting loyalty-tier customers\n\u2022 Activate minimum-spend promotions to lift basket size\n\nSTRATEGIC RECOMMENDATIONS\n\u2022 Introduce loyalty-tier AOV targets \u2014 reward customers exceeding monthly spend thresholds\n\u2022 Analyse category affinity data for personalised cross-sell recommendations\n\nLOSS PREVENTION\nAn AOV shortfall of 60.2% costs $442 over 90 days."
+      "recommendation": "ROOT CAUSE\nAverage order value is 63.6% below baseline at Online Store. Customers are purchasing fewer items per visit.\n\nIMMEDIATE ACTIONS\n\u2022 Launch bundle promotions linking top categories at checkout\n\u2022 Retrain staff on upsell scripts targeting loyalty-tier customers\n\u2022 Activate minimum-spend promotions to lift basket size\n\nSTRATEGIC RECOMMENDATIONS\n\u2022 Introduce loyalty-tier AOV targets \u2014 reward customers exceeding monthly spend thresholds\n\u2022 Analyse category affinity data for personalised cross-sell recommendations\n\nLOSS PREVENTION\nAn AOV shortfall of 63.6% costs $413 over 90 days."
     },
     {
       "store_id": "STR-010",
@@ -1195,156 +1184,33 @@
       "address": "\u2014",
       "zip_code": "\u2014",
       "metric": "net_sales",
-      "actual": 408.07,
-      "baseline": 809.45,
-      "drift_pct": -49.6,
+      "actual": 360.34,
+      "baseline": 707.9,
+      "drift_pct": -49.1,
       "severity": "CRITICAL",
-      "net_sales": 408.07,
-      "loss_30d": 202.4,
-      "loss_60d": 404.81,
-      "loss_90d": 607.21,
+      "net_sales": 360.34,
+      "loss_30d": 176.93,
+      "loss_60d": 353.85,
+      "loss_90d": 530.78,
       "graph_context": {
         "category": [
-          "Furniture",
-          "Grocery",
-          "Sports & Fitness"
+          "Electronics"
         ],
         "brand": [
-          "ComfortWork"
+          "ComfortWork",
+          "NatureBrew",
+          "StyleMax"
         ],
         "loyalty": [
-          "Gold",
-          "Platinum"
+          "Silver",
+          "Platinum",
+          "Gold"
         ],
         "region": [
           "National"
         ]
       },
-      "recommendation": "ROOT CAUSE\nNet sales at Online Store are 49.6% below the cross-store baseline. Key categories and customer segments are underperforming.\n\nIMMEDIATE ACTIONS\n\u2022 Launch a flash promotion on top categories this week\n\u2022 Activate email/push campaigns targeting loyalty-tier customers in National\n\u2022 Review stock levels \u2014 stockouts may be suppressing sales\n\nSTRATEGIC RECOMMENDATIONS\n\u2022 Benchmark Online Store against top-performing peer stores for staffing and layout differences\n\u2022 Run a targeted local marketing campaign for the store's catchment area\n\nLOSS PREVENTION\nContinued underperformance will result in a $607 revenue gap over 90 days."
-    },
-    {
-      "store_id": "STR-003",
-      "store_name": "Chicago Midway",
-      "address": "200 S Michigan Ave",
-      "zip_code": "60604",
-      "metric": "discount_rate",
-      "actual": 2.96,
-      "baseline": 4.29,
-      "drift_pct": -31.0,
-      "severity": "HIGH",
-      "net_sales": 3735.49,
-      "loss_30d": 1042.2,
-      "loss_60d": 2084.4,
-      "loss_90d": 3126.61,
-      "graph_context": {
-        "category": [
-          "Grocery",
-          "Footwear"
-        ],
-        "channel": [
-          "All"
-        ],
-        "promo_type": [
-          "Flash"
-        ],
-        "promotion": [
-          "Loyalty Platinum Reward"
-        ]
-      },
-      "recommendation": "Discount rate is below baseline at Chicago Midway \u2014 promotions are well-controlled. Monitor to ensure discount reduction is not suppressing conversion rates."
-    },
-    {
-      "store_id": "STR-004",
-      "store_name": "Houston Galleria",
-      "address": "5085 Westheimer Rd",
-      "zip_code": "77056",
-      "metric": "net_sales",
-      "actual": 514.32,
-      "baseline": 809.45,
-      "drift_pct": -36.5,
-      "severity": "HIGH",
-      "net_sales": 514.32,
-      "loss_30d": 187.73,
-      "loss_60d": 375.45,
-      "loss_90d": 563.18,
-      "graph_context": {
-        "category": [
-          "Furniture"
-        ],
-        "brand": [
-          "ComfortWork",
-          "GameForce",
-          "StyleMax"
-        ],
-        "loyalty": [
-          "Gold",
-          "Silver"
-        ],
-        "region": [
-          "South"
-        ]
-      },
-      "recommendation": "ROOT CAUSE\nNet sales at Houston Galleria are 36.5% below the cross-store baseline. Key categories and customer segments are underperforming.\n\nIMMEDIATE ACTIONS\n\u2022 Launch a flash promotion on top categories this week\n\u2022 Activate email/push campaigns targeting loyalty-tier customers in South\n\u2022 Review stock levels \u2014 stockouts may be suppressing sales\n\nSTRATEGIC RECOMMENDATIONS\n\u2022 Benchmark Houston Galleria against top-performing peer stores for staffing and layout differences\n\u2022 Run a targeted local marketing campaign for the store's catchment area\n\nLOSS PREVENTION\nContinued underperformance will result in a $563 revenue gap over 90 days."
-    },
-    {
-      "store_id": "STR-009",
-      "store_name": "Denver Union Station",
-      "address": "1701 Wynkoop St",
-      "zip_code": "80202",
-      "metric": "aov",
-      "actual": 179.04,
-      "baseline": 276.27,
-      "drift_pct": -35.2,
-      "severity": "HIGH",
-      "net_sales": 322.97,
-      "loss_30d": 68.21,
-      "loss_60d": 136.42,
-      "loss_90d": 204.63,
-      "graph_context": {
-        "loyalty": [
-          "Gold"
-        ],
-        "promotion": [
-          "Loyalty Platinum Reward",
-          "No Promotion"
-        ],
-        "segment": [
-          "Wholesale"
-        ],
-        "channel": [
-          "All"
-        ]
-      },
-      "recommendation": "ROOT CAUSE\nAverage order value is 35.2% below baseline at Denver Union Station. Customers are purchasing fewer items per visit.\n\nIMMEDIATE ACTIONS\n\u2022 Launch bundle promotions linking top categories at checkout\n\u2022 Retrain staff on upsell scripts targeting loyalty-tier customers\n\u2022 Activate minimum-spend promotions to lift basket size\n\nSTRATEGIC RECOMMENDATIONS\n\u2022 Introduce loyalty-tier AOV targets \u2014 reward customers exceeding monthly spend thresholds\n\u2022 Analyse category affinity data for personalised cross-sell recommendations\n\nLOSS PREVENTION\nAn AOV shortfall of 35.2% costs $205 over 90 days."
-    },
-    {
-      "store_id": "STR-001",
-      "store_name": "Manhattan Flagship",
-      "address": "100 Fifth Avenue",
-      "zip_code": "10011",
-      "metric": "gross_margin",
-      "actual": 44.22,
-      "baseline": 55.79,
-      "drift_pct": -20.7,
-      "severity": "MEDIUM",
-      "net_sales": 1395.69,
-      "loss_30d": 231.13,
-      "loss_60d": 462.25,
-      "loss_90d": 693.38,
-      "graph_context": {
-        "category": [
-          "Furniture",
-          "Electronics"
-        ],
-        "brand": [
-          "TechPro",
-          "GameForce"
-        ],
-        "supplier": [
-          "Supplier B"
-        ]
-      },
-      "recommendation": "ROOT CAUSE\nGross Margin % is 20.7% below baseline at Manhattan Flagship. Product mix or supplier costs are compressing margins.\n\nIMMEDIATE ACTIONS\n\u2022 Review pricing on low-margin SKUs and apply margin floor rules\n\u2022 Renegotiate supplier contracts for top-selling categories\n\u2022 Shift promotions to higher-margin product lines\n\nSTRATEGIC RECOMMENDATIONS\n\u2022 Introduce margin-based category targets reviewed monthly\n\u2022 Analyse product mix vs. top-performing peer stores\n\nLOSS PREVENTION\nContinued margin compression costs $693 over 90 days."
+      "recommendation": "ROOT CAUSE\nNet sales at Online Store are 49.1% below the cross-store baseline. Key categories and customer segments are underperforming.\n\nIMMEDIATE ACTIONS\n\u2022 Launch a flash promotion on top categories this week\n\u2022 Activate email/push campaigns targeting loyalty-tier customers in National\n\u2022 Review stock levels \u2014 stockouts may be suppressing sales\n\nSTRATEGIC RECOMMENDATIONS\n\u2022 Benchmark Online Store against top-performing peer stores for staffing and layout differences\n\u2022 Run a targeted local marketing campaign for the store's catchment area\n\nLOSS PREVENTION\nContinued underperformance will result in a $531 revenue gap over 90 days."
     },
     {
       "store_id": "STR-001",
@@ -1352,22 +1218,20 @@
       "address": "100 Fifth Avenue",
       "zip_code": "10011",
       "metric": "aov",
-      "actual": 228.31,
-      "baseline": 276.27,
-      "drift_pct": -17.4,
-      "severity": "MEDIUM",
-      "net_sales": 1395.69,
-      "loss_30d": 145.71,
-      "loss_60d": 291.42,
-      "loss_90d": 437.13,
+      "actual": 186.3,
+      "baseline": 274.22,
+      "drift_pct": -32.1,
+      "severity": "HIGH",
+      "net_sales": 1067.81,
+      "loss_30d": 205.66,
+      "loss_60d": 411.32,
+      "loss_90d": 616.98,
       "graph_context": {
         "loyalty": [
-          "Bronze",
-          "Gold"
+          "Bronze"
         ],
         "promotion": [
           "Loyalty Platinum Reward",
-          "Christmas Special",
           "No Promotion"
         ],
         "segment": [
@@ -1377,94 +1241,74 @@
           "All"
         ]
       },
-      "recommendation": "ROOT CAUSE\nAverage order value is 17.4% below baseline at Manhattan Flagship. Customers are purchasing fewer items per visit.\n\nIMMEDIATE ACTIONS\n\u2022 Launch bundle promotions linking top categories at checkout\n\u2022 Retrain staff on upsell scripts targeting loyalty-tier customers\n\u2022 Activate minimum-spend promotions to lift basket size\n\nSTRATEGIC RECOMMENDATIONS\n\u2022 Introduce loyalty-tier AOV targets \u2014 reward customers exceeding monthly spend thresholds\n\u2022 Analyse category affinity data for personalised cross-sell recommendations\n\nLOSS PREVENTION\nAn AOV shortfall of 17.4% costs $437 over 90 days."
+      "recommendation": "ROOT CAUSE\nAverage order value is 32.1% below baseline at Manhattan Flagship. Customers are purchasing fewer items per visit.\n\nIMMEDIATE ACTIONS\n\u2022 Launch bundle promotions linking top categories at checkout\n\u2022 Retrain staff on upsell scripts targeting loyalty-tier customers\n\u2022 Activate minimum-spend promotions to lift basket size\n\nSTRATEGIC RECOMMENDATIONS\n\u2022 Introduce loyalty-tier AOV targets \u2014 reward customers exceeding monthly spend thresholds\n\u2022 Analyse category affinity data for personalised cross-sell recommendations\n\nLOSS PREVENTION\nAn AOV shortfall of 32.1% costs $617 over 90 days."
     },
     {
       "store_id": "STR-006",
       "store_name": "Philadelphia Center",
       "address": "1500 Market St",
       "zip_code": "19102",
-      "metric": "gross_margin",
-      "actual": 47.18,
-      "baseline": 55.79,
-      "drift_pct": -15.4,
-      "severity": "MEDIUM",
-      "net_sales": 469.96,
-      "loss_30d": 57.9,
-      "loss_60d": 115.8,
-      "loss_90d": 173.7,
+      "metric": "net_sales",
+      "actual": 425.02,
+      "baseline": 707.9,
+      "drift_pct": -40.0,
+      "severity": "HIGH",
+      "net_sales": 425.02,
+      "loss_30d": 170.01,
+      "loss_60d": 340.02,
+      "loss_90d": 510.02,
       "graph_context": {
         "category": [
-          "Apparel"
-        ],
-        "brand": [
-          "ComfortWork",
-          "GameForce",
-          "NatureBrew"
-        ],
-        "supplier": [
-          "Supplier B"
-        ]
-      },
-      "recommendation": "ROOT CAUSE\nGross Margin % is 15.4% below baseline at Philadelphia Center. Product mix or supplier costs are compressing margins.\n\nIMMEDIATE ACTIONS\n\u2022 Review pricing on low-margin SKUs and apply margin floor rules\n\u2022 Renegotiate supplier contracts for top-selling categories\n\u2022 Shift promotions to higher-margin product lines\n\nSTRATEGIC RECOMMENDATIONS\n\u2022 Introduce margin-based category targets reviewed monthly\n\u2022 Analyse product mix vs. top-performing peer stores\n\nLOSS PREVENTION\nContinued margin compression costs $174 over 90 days."
-    },
-    {
-      "store_id": "STR-010",
-      "store_name": "Online Store",
-      "address": "\u2014",
-      "zip_code": "\u2014",
-      "metric": "gross_margin",
-      "actual": 66.19,
-      "baseline": 55.79,
-      "drift_pct": 18.6,
-      "severity": "MEDIUM",
-      "net_sales": 408.07,
-      "loss_30d": 60.72,
-      "loss_60d": 121.44,
-      "loss_90d": 182.16,
-      "graph_context": {
-        "category": [
-          "Apparel"
-        ],
-        "brand": [
-          "StyleMax",
-          "NatureBrew",
-          "GameForce"
-        ],
-        "supplier": [
-          "DirectSource",
-          "Supplier A"
-        ]
-      },
-      "recommendation": "Gross Margin % is above baseline \u2014 product mix and pricing are healthy at Online Store. Continue monitoring supplier costs to sustain this advantage."
-    },
-    {
-      "store_id": "STR-002",
-      "store_name": "LA Downtown",
-      "address": "500 Wilshire Blvd",
-      "zip_code": "90010",
-      "metric": "gross_margin",
-      "actual": 63.51,
-      "baseline": 55.79,
-      "drift_pct": 13.8,
-      "severity": "LOW",
-      "net_sales": 306.7,
-      "loss_30d": 33.86,
-      "loss_60d": 67.72,
-      "loss_90d": 101.58,
-      "graph_context": {
-        "category": [
-          "Furniture",
+          "Apparel",
+          "Sports & Fitness",
           "Grocery"
         ],
         "brand": [
+          "NatureBrew",
           "GameForce"
         ],
+        "loyalty": [
+          "Gold",
+          "Platinum",
+          "Silver"
+        ],
+        "region": [
+          "Northeast"
+        ]
+      },
+      "recommendation": "ROOT CAUSE\nNet sales at Philadelphia Center are 40.0% below the cross-store baseline. Key categories and customer segments are underperforming.\n\nIMMEDIATE ACTIONS\n\u2022 Launch a flash promotion on top categories this week\n\u2022 Activate email/push campaigns targeting loyalty-tier customers in Northeast\n\u2022 Review stock levels \u2014 stockouts may be suppressing sales\n\nSTRATEGIC RECOMMENDATIONS\n\u2022 Benchmark Philadelphia Center against top-performing peer stores for staffing and layout differences\n\u2022 Run a targeted local marketing campaign for the store's catchment area\n\nLOSS PREVENTION\nContinued underperformance will result in a $510 revenue gap over 90 days."
+    },
+    {
+      "store_id": "STR-001",
+      "store_name": "Manhattan Flagship",
+      "address": "100 Fifth Avenue",
+      "zip_code": "10011",
+      "metric": "gross_margin",
+      "actual": 46.85,
+      "baseline": 56.09,
+      "drift_pct": -16.5,
+      "severity": "MEDIUM",
+      "net_sales": 1067.81,
+      "loss_30d": 140.95,
+      "loss_60d": 281.9,
+      "loss_90d": 422.85,
+      "graph_context": {
+        "category": [
+          "Electronics",
+          "Grocery",
+          "Furniture"
+        ],
+        "brand": [
+          "ComfortWork",
+          "NatureBrew"
+        ],
         "supplier": [
+          "Global Parts Co",
+          "Supplier A",
           "Supplier B"
         ]
       },
-      "recommendation": "Gross Margin % is above baseline \u2014 product mix and pricing are healthy at LA Downtown. Continue monitoring supplier costs to sustain this advantage."
+      "recommendation": "ROOT CAUSE\nGross Margin % is 16.5% below baseline at Manhattan Flagship. Product mix or supplier costs are compressing margins.\n\nIMMEDIATE ACTIONS\n\u2022 Review pricing on low-margin SKUs and apply margin floor rules\n\u2022 Renegotiate supplier contracts for top-selling categories\n\u2022 Shift promotions to higher-margin product lines\n\nSTRATEGIC RECOMMENDATIONS\n\u2022 Introduce margin-based category targets reviewed monthly\n\u2022 Analyse product mix vs. top-performing peer stores\n\nLOSS PREVENTION\nContinued margin compression costs $423 over 90 days."
     },
     {
       "store_id": "STR-003",
@@ -1472,56 +1316,255 @@
       "address": "200 S Michigan Ave",
       "zip_code": "60604",
       "metric": "gross_margin",
-      "actual": 48.72,
-      "baseline": 55.79,
-      "drift_pct": -12.7,
-      "severity": "LOW",
-      "net_sales": 3735.49,
-      "loss_30d": 379.53,
-      "loss_60d": 759.05,
-      "loss_90d": 1138.58,
+      "actual": 42.53,
+      "baseline": 56.09,
+      "drift_pct": -24.2,
+      "severity": "MEDIUM",
+      "net_sales": 3215.26,
+      "loss_30d": 622.47,
+      "loss_60d": 1244.95,
+      "loss_90d": 1867.42,
       "graph_context": {
         "category": [
+          "Apparel",
+          "Electronics",
           "Grocery"
         ],
         "brand": [
-          "NatureBrew"
+          "GameForce",
+          "NatureBrew",
+          "ComfortWork"
         ],
         "supplier": [
-          "Supplier B",
-          "Supplier A"
+          "DirectSource"
         ]
       },
-      "recommendation": "ROOT CAUSE\nGross Margin % is 12.7% below baseline at Chicago Midway. Product mix or supplier costs are compressing margins.\n\nIMMEDIATE ACTIONS\n\u2022 Review pricing on low-margin SKUs and apply margin floor rules\n\u2022 Renegotiate supplier contracts for top-selling categories\n\u2022 Shift promotions to higher-margin product lines\n\nSTRATEGIC RECOMMENDATIONS\n\u2022 Introduce margin-based category targets reviewed monthly\n\u2022 Analyse product mix vs. top-performing peer stores\n\nLOSS PREVENTION\nContinued margin compression costs $1,139 over 90 days."
+      "recommendation": "ROOT CAUSE\nGross Margin % is 24.2% below baseline at Chicago Midway. Product mix or supplier costs are compressing margins.\n\nIMMEDIATE ACTIONS\n\u2022 Review pricing on low-margin SKUs and apply margin floor rules\n\u2022 Renegotiate supplier contracts for top-selling categories\n\u2022 Shift promotions to higher-margin product lines\n\nSTRATEGIC RECOMMENDATIONS\n\u2022 Introduce margin-based category targets reviewed monthly\n\u2022 Analyse product mix vs. top-performing peer stores\n\nLOSS PREVENTION\nContinued margin compression costs $1,867 over 90 days."
     },
     {
-      "store_id": "STR-008",
-      "store_name": "Seattle Capitol Hill",
-      "address": "400 Pine St",
-      "zip_code": "98101",
-      "metric": "gross_margin",
-      "actual": 64.02,
-      "baseline": 55.79,
-      "drift_pct": 14.7,
-      "severity": "LOW",
-      "net_sales": 238.94,
-      "loss_30d": 28.1,
-      "loss_60d": 56.2,
-      "loss_90d": 84.3,
+      "store_id": "STR-004",
+      "store_name": "Houston Galleria",
+      "address": "5085 Westheimer Rd",
+      "zip_code": "77056",
+      "metric": "discount_rate",
+      "actual": 5.44,
+      "baseline": 4.39,
+      "drift_pct": 23.8,
+      "severity": "MEDIUM",
+      "net_sales": 552.61,
+      "loss_30d": 118.37,
+      "loss_60d": 236.74,
+      "loss_90d": 355.11,
       "graph_context": {
         "category": [
+          "Grocery",
+          "Electronics"
+        ],
+        "channel": [
+          "All"
+        ],
+        "promo_type": [
+          "Flash",
+          "Loyalty"
+        ],
+        "promotion": [
+          "Loyalty Gold Reward",
+          "Loyalty Platinum Reward",
+          "No Promotion"
+        ]
+      },
+      "recommendation": "ROOT CAUSE\nDiscount rate is 23.8% above baseline at Houston Galleria. Promotions are being applied too broadly, eroding net revenue.\n\nIMMEDIATE ACTIONS\n\u2022 Cap stackable promotions \u2014 disable overlapping discount combinations\n\u2022 Restrict discount eligibility to top loyalty tiers only\n\u2022 Set a per-transaction discount ceiling of 15%\n\nSTRATEGIC RECOMMENDATIONS\n\u2022 Redesign promotion calendar to space discount events 3+ weeks apart\n\u2022 Shift to personalised offers based on customer loyalty tier\n\nLOSS PREVENTION\nExcess discounting will cost $355 in 90 days."
+    },
+    {
+      "store_id": "STR-004",
+      "store_name": "Houston Galleria",
+      "address": "5085 Westheimer Rd",
+      "zip_code": "77056",
+      "metric": "net_sales",
+      "actual": 552.61,
+      "baseline": 707.9,
+      "drift_pct": -21.9,
+      "severity": "MEDIUM",
+      "net_sales": 552.61,
+      "loss_30d": 121.02,
+      "loss_60d": 242.04,
+      "loss_90d": 363.06,
+      "graph_context": {
+        "category": [
+          "Furniture"
+        ],
+        "brand": [
+          "GameForce",
+          "StyleMax",
+          "NatureBrew"
+        ],
+        "loyalty": [
+          "Platinum"
+        ],
+        "region": [
+          "South"
+        ]
+      },
+      "recommendation": "ROOT CAUSE\nNet sales at Houston Galleria are 21.9% below the cross-store baseline. Key categories and customer segments are underperforming.\n\nIMMEDIATE ACTIONS\n\u2022 Launch a flash promotion on top categories this week\n\u2022 Activate email/push campaigns targeting loyalty-tier customers in South\n\u2022 Review stock levels \u2014 stockouts may be suppressing sales\n\nSTRATEGIC RECOMMENDATIONS\n\u2022 Benchmark Houston Galleria against top-performing peer stores for staffing and layout differences\n\u2022 Run a targeted local marketing campaign for the store's catchment area\n\nLOSS PREVENTION\nContinued underperformance will result in a $363 revenue gap over 90 days."
+    },
+    {
+      "store_id": "STR-007",
+      "store_name": "San Antonio Riverwalk",
+      "address": "849 E Commerce St",
+      "zip_code": "78205",
+      "metric": "discount_rate",
+      "actual": 5.49,
+      "baseline": 4.39,
+      "drift_pct": 24.9,
+      "severity": "MEDIUM",
+      "net_sales": 266.85,
+      "loss_30d": 59.8,
+      "loss_60d": 119.6,
+      "loss_90d": 179.4,
+      "graph_context": {
+        "category": [
+          "Home & Kitchen"
+        ],
+        "channel": [
+          "All"
+        ],
+        "promo_type": [
+          "Loyalty"
+        ],
+        "promotion": [
+          "Loyalty Gold Reward"
+        ]
+      },
+      "recommendation": "ROOT CAUSE\nDiscount rate is 24.9% above baseline at San Antonio Riverwalk. Promotions are being applied too broadly, eroding net revenue.\n\nIMMEDIATE ACTIONS\n\u2022 Cap stackable promotions \u2014 disable overlapping discount combinations\n\u2022 Restrict discount eligibility to top loyalty tiers only\n\u2022 Set a per-transaction discount ceiling of 15%\n\nSTRATEGIC RECOMMENDATIONS\n\u2022 Redesign promotion calendar to space discount events 3+ weeks apart\n\u2022 Shift to personalised offers based on customer loyalty tier\n\nLOSS PREVENTION\nExcess discounting will cost $179 in 90 days."
+    },
+    {
+      "store_id": "STR-010",
+      "store_name": "Online Store",
+      "address": "\u2014",
+      "zip_code": "\u2014",
+      "metric": "gross_margin",
+      "actual": 66.67,
+      "baseline": 56.09,
+      "drift_pct": 18.9,
+      "severity": "MEDIUM",
+      "net_sales": 360.34,
+      "loss_30d": 54.48,
+      "loss_60d": 108.97,
+      "loss_90d": 163.45,
+      "graph_context": {
+        "category": [
+          "Electronics",
+          "Home & Kitchen",
           "Apparel"
         ],
         "brand": [
-          "NatureBrew"
+          "ComfortWork",
+          "StyleMax"
         ],
         "supplier": [
-          "Supplier A",
-          "Supplier B",
-          "Global Parts Co"
+          "Global Parts Co",
+          "Supplier A"
         ]
       },
-      "recommendation": "Gross Margin % is above baseline \u2014 product mix and pricing are healthy at Seattle Capitol Hill. Continue monitoring supplier costs to sustain this advantage."
+      "recommendation": "Gross Margin % is above baseline \u2014 product mix and pricing are healthy at Online Store. Continue monitoring supplier costs to sustain this advantage."
+    },
+    {
+      "store_id": "STR-010",
+      "store_name": "Online Store",
+      "address": "\u2014",
+      "zip_code": "\u2014",
+      "metric": "discount_rate",
+      "actual": 5.15,
+      "baseline": 4.39,
+      "drift_pct": 17.2,
+      "severity": "MEDIUM",
+      "net_sales": 360.34,
+      "loss_30d": 55.78,
+      "loss_60d": 111.56,
+      "loss_90d": 167.34,
+      "graph_context": {
+        "category": [
+          "Electronics",
+          "Footwear",
+          "Furniture"
+        ],
+        "channel": [
+          "All"
+        ],
+        "promo_type": [
+          "Seasonal",
+          "Loyalty",
+          "Flash"
+        ],
+        "promotion": [
+          "Loyalty Platinum Reward"
+        ]
+      },
+      "recommendation": "ROOT CAUSE\nDiscount rate is 17.2% above baseline at Online Store. Promotions are being applied too broadly, eroding net revenue.\n\nIMMEDIATE ACTIONS\n\u2022 Cap stackable promotions \u2014 disable overlapping discount combinations\n\u2022 Restrict discount eligibility to top loyalty tiers only\n\u2022 Set a per-transaction discount ceiling of 15%\n\nSTRATEGIC RECOMMENDATIONS\n\u2022 Redesign promotion calendar to space discount events 3+ weeks apart\n\u2022 Shift to personalised offers based on customer loyalty tier\n\nLOSS PREVENTION\nExcess discounting will cost $167 in 90 days."
+    },
+    {
+      "store_id": "STR-003",
+      "store_name": "Chicago Midway",
+      "address": "200 S Michigan Ave",
+      "zip_code": "60604",
+      "metric": "discount_rate",
+      "actual": 3.85,
+      "baseline": 4.39,
+      "drift_pct": -12.4,
+      "severity": "LOW",
+      "net_sales": 3215.26,
+      "loss_30d": 358.82,
+      "loss_60d": 717.65,
+      "loss_90d": 1076.47,
+      "graph_context": {
+        "category": [
+          "Furniture",
+          "Grocery"
+        ],
+        "channel": [
+          "All"
+        ],
+        "promo_type": [
+          "Loyalty",
+          "Flash"
+        ],
+        "promotion": [
+          "Easter Weekend",
+          "No Promotion",
+          "Loyalty Platinum Reward"
+        ]
+      },
+      "recommendation": "Discount rate is below baseline at Chicago Midway \u2014 promotions are well-controlled. Monitor to ensure discount reduction is not suppressing conversion rates."
+    },
+    {
+      "store_id": "STR-007",
+      "store_name": "San Antonio Riverwalk",
+      "address": "849 E Commerce St",
+      "zip_code": "78205",
+      "metric": "gross_margin",
+      "actual": 62.9,
+      "baseline": 56.09,
+      "drift_pct": 12.1,
+      "severity": "LOW",
+      "net_sales": 266.85,
+      "loss_30d": 25.83,
+      "loss_60d": 51.66,
+      "loss_90d": 77.49,
+      "graph_context": {
+        "category": [
+          "Home & Kitchen",
+          "Grocery",
+          "Apparel"
+        ],
+        "brand": [
+          "TechPro"
+        ],
+        "supplier": [
+          "Global Parts Co",
+          "Supplier B"
+        ]
+      },
+      "recommendation": "Gross Margin % is above baseline \u2014 product mix and pricing are healthy at San Antonio Riverwalk. Continue monitoring supplier costs to sustain this advantage."
     }
   ]
 }
